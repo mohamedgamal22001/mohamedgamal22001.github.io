@@ -176,6 +176,31 @@
       .contact-box p { color: var(--muted); margin: 0 auto 20px; max-width: 36rem; }
       .contact-box .cta-row { justify-content: center; margin-bottom: 0; }
       footer { padding: 26px 0 40px; color: var(--muted); font-size: 0.88rem; text-align: center; }
+
+      .card-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; margin-top: 8px; }
+      .card-actions .visit { margin-top: 0; }
+      .preview-btn {
+        appearance: none; border: 1px solid var(--accent); background: var(--accent-soft); color: var(--accent-strong);
+        border-radius: 999px; padding: 8px 14px; min-height: 40px; font: inherit; font-weight: 700; cursor: pointer;
+      }
+      .preview-btn:hover { border-color: var(--accent-strong); }
+      #sites .shot img { cursor: zoom-in; }
+      .project-dialog {
+        width: min(920px, calc(100vw - 32px)); max-height: calc(100vh - 32px); overflow: auto;
+        border: 1px solid var(--line); border-radius: 18px; padding: 0; background: var(--surface); color: var(--ink);
+        box-shadow: 0 24px 80px rgba(0,0,0,.28);
+      }
+      .project-dialog::backdrop { background: rgba(10, 14, 16, .68); backdrop-filter: blur(4px); }
+      .project-dialog img { display: block; width: 100%; max-height: 58vh; object-fit: cover; object-position: top center; background: var(--surface-2); }
+      .project-dialog-body { padding: 22px; }
+      .project-dialog h3 { margin: 0 44px 8px 0; font-size: 1.55rem; line-height: 1.25; }
+      .project-dialog p { color: var(--muted); margin: 0 0 16px; }
+      .project-dialog .preview-note { font-size: .92rem; border-inline-start: 3px solid var(--accent); padding-inline-start: 12px; }
+      .dialog-close {
+        position: absolute; top: 12px; inset-inline-end: 12px; width: 40px; height: 40px; border-radius: 50%;
+        border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 1.35rem; line-height: 1; cursor: pointer;
+      }
+      .dialog-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
     </style>
   </head>
   <body>
@@ -215,7 +240,7 @@
           </a>
         </div>
         <div class="stats">
-          <div class="stat"><b>6</b><span>Live WordPress websites</span></div>
+          <div class="stat"><b>6</b><span>WordPress websites</span></div>
           <div class="stat"><b>5</b><span>Stores on the Salla platform</span></div>
           <div class="stat"><b>4</b><span>Laravel projects on GitHub</span></div>
           <div class="stat"><b>3+</b><span>Years of WordPress experience</span></div>
@@ -225,7 +250,7 @@
       <!-- ================= WORDPRESS SITES ================= -->
       <section id="sites">
         <div class="sec-head"><span class="mono">01</span><h2>WordPress Websites</h2></div>
-        <p class="sec-sub">Real, live websites I designed and built for clients in Europe, the Gulf and Egypt — click any of them and see for yourself.</p>
+        <p class="sec-sub">Selected WordPress websites I designed and built for clients in Europe, the Gulf and Egypt. Each project has a stored preview, so the work remains viewable even if a client website changes or goes offline.</p>
         <div class="grid">
 
           <article class="card">
@@ -237,7 +262,7 @@
               <h3>Mount Taxi</h3>
               <p>Booking website for an Innsbruck Airport taxi service in Austria — trip search and online booking at fixed prices, with an English interface for customers across Europe.</p>
               <div class="tags"><span class="tag">WordPress</span><span class="tag">Online Booking</span><span class="tag">Austria</span></div>
-              <a class="visit" href="https://mounttaxi.com/" target="_blank" rel="noopener"><span>Visit website</span> ↗</a>
+              <div class="card-actions"><button class="preview-btn" type="button">Preview project</button><a class="visit" href="https://mounttaxi.com/" target="_blank" rel="noopener"><span>Visit live site</span> ↗</a></div>
             </div>
           </article>
 
@@ -250,7 +275,7 @@
               <h3>Sabeeli Academy</h3>
               <p>An online academy for Quran, Arabic and Islamic studies — built with a fully custom WordPress theme, with course pages and pricing plans.</p>
               <div class="tags"><span class="tag">WordPress</span><span class="tag">Custom Theme</span><span class="tag">E-learning</span></div>
-              <a class="visit" href="http://sabeeliacademy.com" target="_blank" rel="noopener"><span>Visit website</span> ↗</a>
+              <div class="card-actions"><button class="preview-btn" type="button">Preview project</button><a class="visit" href="http://sabeeliacademy.com" target="_blank" rel="noopener"><span>Visit live site</span> ↗</a></div>
             </div>
           </article>
 
@@ -263,7 +288,7 @@
               <h3>Afaf Bn Ali — Coaching</h3>
               <p>An Arabic coaching and consultancy website — programs, transformation stories and private session booking, with a full Arabic (RTL) design for an Arab audience.</p>
               <div class="tags"><span class="tag">WordPress</span><span class="tag">Arabic RTL</span><span class="tag">Coaching</span></div>
-              <a class="visit" href="https://afafbnali.com/" target="_blank" rel="noopener"><span>Visit website</span> ↗</a>
+              <div class="card-actions"><button class="preview-btn" type="button">Preview project</button><a class="visit" href="https://afafbnali.com/" target="_blank" rel="noopener"><span>Visit live site</span> ↗</a></div>
             </div>
           </article>
 
@@ -276,7 +301,7 @@
               <h3>Carvice Group</h3>
               <p>An Arabic car-maintenance company website — services, branches, offers and FAQs, with a custom WordPress theme and a dark identity with gold accents.</p>
               <div class="tags"><span class="tag">WordPress</span><span class="tag">Custom Theme</span><span class="tag">Arabic RTL</span></div>
-              <a class="visit" href="https://carvicegroup.com/" target="_blank" rel="noopener"><span>Visit website</span> ↗</a>
+              <div class="card-actions"><button class="preview-btn" type="button">Preview project</button><a class="visit" href="https://carvicegroup.com/" target="_blank" rel="noopener"><span>Visit live site</span> ↗</a></div>
             </div>
           </article>
 
@@ -289,7 +314,7 @@
               <h3>Napoli Cheef</h3>
               <p>An Italian restaurant website in Riyadh — an interactive menu with categories (pizza, pasta, risotto) and online ordering, with a custom Arabic WordPress theme.</p>
               <div class="tags"><span class="tag">WordPress</span><span class="tag">Custom Theme</span><span class="tag">Restaurant</span></div>
-              <a class="visit" href="https://napolicheef.com/" target="_blank" rel="noopener"><span>Visit website</span> ↗</a>
+              <div class="card-actions"><button class="preview-btn" type="button">Preview project</button><a class="visit" href="https://napolicheef.com/" target="_blank" rel="noopener"><span>Visit live site</span> ↗</a></div>
             </div>
           </article>
 
@@ -302,7 +327,7 @@
               <h3>Haven Auto</h3>
               <p>Website for a car care and paint protection centre in Riyadh — PPF films, nano-ceramic coating, thermal insulation and professional detailing and polishing, with a dark identity with gold accents and appointment booking via WhatsApp.</p>
               <div class="tags"><span class="tag">WordPress</span><span class="tag">Car Care / PPF</span><span class="tag">Saudi Arabia</span></div>
-              <a class="visit" href="https://haven-auto.com/" target="_blank" rel="noopener"><span>Visit website</span> ↗</a>
+              <div class="card-actions"><button class="preview-btn" type="button">Preview project</button><a class="visit" href="https://haven-auto.com/" target="_blank" rel="noopener"><span>Visit live site</span> ↗</a></div>
             </div>
           </article>
 
@@ -472,5 +497,57 @@
       </footer>
     </main>
 
+
+    <dialog class="project-dialog" id="projectDialog" aria-labelledby="projectDialogTitle">
+      <button class="dialog-close" type="button" aria-label="Close project preview">×</button>
+      <img id="projectDialogImage" alt="" />
+      <div class="project-dialog-body">
+        <h3 id="projectDialogTitle"></h3>
+        <p id="projectDialogDescription"></p>
+        <div class="tags" id="projectDialogTags"></div>
+        <p class="preview-note">Stored preview from the delivered website. The live website may change over time, but this preview keeps the project viewable.</p>
+        <div class="dialog-actions">
+          <a class="btn primary" id="projectDialogLive" href="#" target="_blank" rel="noopener">Visit live site ↗</a>
+          <button class="btn" id="projectDialogDone" type="button">Back to portfolio</button>
+        </div>
+      </div>
+    </dialog>
+
+    <script>
+      (() => {
+        const dialog = document.getElementById('projectDialog');
+        const image = document.getElementById('projectDialogImage');
+        const title = document.getElementById('projectDialogTitle');
+        const description = document.getElementById('projectDialogDescription');
+        const tags = document.getElementById('projectDialogTags');
+        const live = document.getElementById('projectDialogLive');
+
+        function openProject(card) {
+          const shot = card.querySelector('.shot img');
+          const heading = card.querySelector('h3');
+          const text = card.querySelector('.card-body p');
+          const visit = card.querySelector('.visit');
+          image.src = shot.src;
+          image.alt = shot.alt;
+          title.textContent = heading.textContent.trim();
+          description.textContent = text.textContent.trim();
+          tags.replaceChildren(...[...card.querySelectorAll('.tag')].map(tag => tag.cloneNode(true)));
+          live.href = visit.href;
+          if (typeof dialog.showModal === 'function') dialog.showModal();
+          else dialog.setAttribute('open', '');
+        }
+
+        document.querySelectorAll('#sites .card').forEach(card => {
+          card.querySelector('.preview-btn')?.addEventListener('click', () => openProject(card));
+          card.querySelector('.shot img')?.addEventListener('click', () => openProject(card));
+        });
+        dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+        document.getElementById('projectDialogDone').addEventListener('click', () => dialog.close());
+        dialog.addEventListener('click', event => {
+          const rect = dialog.getBoundingClientRect();
+          if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+        });
+      })();
+    </script>
   </body>
 </html>
