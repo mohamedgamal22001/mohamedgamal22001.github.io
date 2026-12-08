@@ -70,7 +70,11 @@
         padding: 10px 12px; border-radius: 8px; min-height: 40px; display: inline-flex; align-items: center;
       }
       nav.main a:hover { color: var(--ink); background: var(--surface-2); }
-      @media (max-width: 720px) { nav.main { gap: 0; } nav.main a { padding: 8px 9px; font-size: 0.85rem; } }
+      @media (max-width: 720px) {
+        header.topbar { position: static; }
+        nav.main { gap: 0; }
+        nav.main a { padding: 8px 9px; font-size: 0.85rem; }
+      }
 
       /* ---------- hero ---------- */
       .hero { padding: 56px 0 40px; }
