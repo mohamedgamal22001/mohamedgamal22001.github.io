@@ -1,15 +1,13 @@
-<!doctype html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
-    <link rel="icon" href="data:," />
+<html lang="en" dir="ltr"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" href="data:,">
     <title>Mohamed Gamal — Portfolio</title>
-    <meta name="description" content="Portfolio of Mohamed Gamal MahmoudPortfolio of Mohamed Gamal, backend developer in Mansoura, Egypt: Laravel REST APIs, MySQL, and WordPress and Salla client sites." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+    <meta name="description" content="Portfolio of Mohamed Gamal MahmoudPortfolio of Mohamed Gamal, backend developer in Mansoura, Egypt: Laravel REST APIs, MySQL, and WordPress and Salla client sites.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
     <style>
       :root {
         --bg: #f6f4ef;
@@ -88,6 +86,9 @@
 
       /* ---------- site cards ---------- */
       .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+      /* WordPress section: two cards per row so the cover text stays readable; one per row on phones */
+      #sites .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      @media (max-width: 720px) { #sites .grid { grid-template-columns: 1fr; } }
       .card {
         background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
         overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow);
@@ -197,15 +198,15 @@
         <p class="bio">Backend developer in Mansoura, Egypt. I build REST APIs with PHP and Laravel: MySQL schemas, token authentication, scheduled jobs, roles and permissions. I also build WordPress sites for clients, five with themes written from scratch and the rest on existing themes, three of them with Elementor, and I run Saudi stores on Salla. Three years of client work, including a digital marketing agency in Mansoura and sites and stores across Egypt, Saudi Arabia and Austria.</p>
         <div class="cta-row">
           <a class="btn primary" href="https://www.linkedin.com/in/mohamed-gamal-7b2b03253" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"></path></svg>
             LinkedIn
           </a>
           <a class="btn" href="https://github.com/mohamedgamal22001" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 12l5 8M16 4l5 8-5 8"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 12l5 8M16 4l5 8-5 8"></path></svg>
             GitHub
           </a>
           <a class="btn" href="https://mohamedgamal22001.github.io/CV_Mohamed_Gamal_Backend.pdf" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8M16 17H8M10 9H8"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path><path d="M16 13H8M16 17H8M10 9H8"></path></svg>
             View CV
           </a>
         </div>
@@ -226,7 +227,7 @@
           <article class="card">
             <div class="shot">
               <div class="shot-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url mono">mounttaxi.com</span></div>
-              <a class="shot-link" href="projects/mount-taxi/" aria-label="Preview Mount Taxi"><img src="assets/projects/mount-taxi.jpg" alt="Screenshot of the Mount Taxi website for Innsbruck Airport taxi booking" /></a>
+              <a class="shot-link" href="projects/mount-taxi/" aria-label="Preview Mount Taxi"><img src="assets/projects/mount-taxi.jpg" alt="Screenshot of the Mount Taxi website for Innsbruck Airport taxi booking"></a>
             </div>
             <div class="card-body">
               <h3>Mount Taxi</h3>
@@ -239,7 +240,7 @@
           <article class="card">
             <div class="shot">
               <div class="shot-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url mono">napolicheef.com</span></div>
-              <a class="shot-link" href="projects/napoli-cheef/" aria-label="Preview Napoli Cheef"><img src="assets/projects/napoli-cheef.jpg" alt="Screenshot of the Napoli Cheef Italian restaurant website in Riyadh" /></a>
+              <a class="shot-link" href="projects/napoli-cheef/" aria-label="Preview Napoli Cheef"><img src="assets/projects/napoli-cheef.jpg" alt="Screenshot of the Napoli Cheef Italian restaurant website in Riyadh"></a>
             </div>
             <div class="card-body">
               <h3>Napoli Cheef</h3>
@@ -252,7 +253,7 @@
           <article class="card">
             <div class="shot">
               <div class="shot-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url mono">haven-auto.com</span></div>
-              <a class="shot-link" href="projects/haven-auto/" aria-label="Preview Haven Auto"><img src="assets/projects/haven-auto.jpg" alt="Screenshot of the Haven Auto car care and paint protection website in Riyadh" /></a>
+              <a class="shot-link" href="projects/haven-auto/" aria-label="Preview Haven Auto"><img src="assets/projects/haven-auto.jpg" alt="Screenshot of the Haven Auto car care and paint protection website in Riyadh"></a>
             </div>
             <div class="card-body">
               <h3>Haven Auto</h3>
@@ -265,7 +266,7 @@
           <article class="card">
             <div class="shot">
               <div class="shot-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url mono">proleadksa.com</span></div>
-              <a class="shot-link" href="projects/prolead/" aria-label="Preview ProLead"><img src="assets/projects/prolead.jpg" alt="Screenshot of the ProLead digital marketing agency website in Saudi Arabia" /></a>
+              <a class="shot-link" href="projects/prolead/" aria-label="Preview ProLead"><img src="assets/projects/prolead.jpg" alt="Screenshot of the ProLead digital marketing agency website in Saudi Arabia"></a>
             </div>
             <div class="card-body">
               <h3>ProLead</h3>
@@ -278,7 +279,7 @@
           <article class="card">
             <div class="shot">
               <div class="shot-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url mono">sabeeliacademy.com</span></div>
-              <a class="shot-link" href="projects/sabeeli-academy/" aria-label="Preview Sabeeli Academy"><img src="assets/projects/sabeeli-academy.jpg" alt="Screenshot of the Sabeeli Academy online Quran learning website" /></a>
+              <a class="shot-link" href="projects/sabeeli-academy/" aria-label="Preview Sabeeli Academy"><img src="assets/projects/sabeeli-academy.jpg" alt="Screenshot of the Sabeeli Academy online Quran learning website"></a>
             </div>
             <div class="card-body">
               <h3>Sabeeli Academy</h3>
@@ -291,7 +292,7 @@
           <article class="card">
             <div class="shot">
               <div class="shot-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url mono">talaecompany.com</span></div>
-              <a class="shot-link" href="projects/talae-company/" aria-label="Preview Talae Construction Group"><img src="assets/projects/talae-company.jpg" alt="Screenshot of the Talae Construction Group website for UPVC and aluminium windows in Saudi Arabia" /></a>
+              <a class="shot-link" href="projects/talae-company/" aria-label="Preview Talae Construction Group"><img src="assets/projects/talae-company.jpg" alt="Screenshot of the Talae Construction Group website for UPVC and aluminium windows in Saudi Arabia"></a>
             </div>
             <div class="card-body">
               <h3>Talae Construction Group</h3>
@@ -304,7 +305,7 @@
           <article class="card">
             <div class="shot">
               <div class="shot-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url mono">mshbaat.com</span></div>
-              <a class="shot-link" href="projects/mshbaat/" aria-label="Preview Creative Engineering — Mshbaat"><img src="assets/projects/mshbaat.jpg" alt="Screenshot of the Creative Engineering website for GRC facades, general contracting and mashabat in Riyadh" /></a>
+              <a class="shot-link" href="projects/mshbaat/" aria-label="Preview Creative Engineering — Mshbaat"><img src="assets/projects/mshbaat.jpg" alt="Screenshot of the Creative Engineering website for GRC facades, general contracting and mashabat in Riyadh"></a>
             </div>
             <div class="card-body">
               <h3>Creative Engineering — Mshbaat</h3>
@@ -317,7 +318,7 @@
 <article class="card">
             <div class="shot">
               <div class="shot-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url mono">carvicegroup.com</span></div>
-              <a class="shot-link" href="projects/carvice-group/" aria-label="Preview Carvice Group"><img src="assets/projects/carvice-group.jpg" alt="Screenshot of the Carvice Group car maintenance website" /></a>
+              <a class="shot-link" href="projects/carvice-group/" aria-label="Preview Carvice Group"><img src="assets/projects/carvice-group.jpg" alt="Screenshot of the Carvice Group car maintenance website"></a>
             </div>
             <div class="card-body">
               <h3>Carvice Group</h3>
@@ -330,7 +331,7 @@
           <article class="card">
             <div class="shot">
               <div class="shot-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url mono">afafbnali.com</span></div>
-              <a class="shot-link" href="projects/afaf-bn-ali/" aria-label="Preview Afaf Bn Ali — Coaching"><img src="assets/projects/afaf-bn-ali.jpg" alt="Screenshot of the Afaf Bn Ali Arabic coaching website" /></a>
+              <a class="shot-link" href="projects/afaf-bn-ali/" aria-label="Preview Afaf Bn Ali — Coaching"><img src="assets/projects/afaf-bn-ali.jpg" alt="Screenshot of the Afaf Bn Ali Arabic coaching website"></a>
             </div>
             <div class="card-body">
               <h3>Afaf Bn Ali — Coaching</h3>
@@ -354,22 +355,22 @@
             <div class="s-meta"><span class="badge-salla">Salla</span><span class="badge-geo">Saudi Arabia</span></div>
           </div>
           <a class="store" href="https://sakura-gifts.com" target="_blank" rel="noopener">
-            <span class="s-name">Sakura Gifts <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+            <span class="s-name">Sakura Gifts <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></span>
             <div class="s-niche">Gifts &amp; flowers</div>
             <div class="s-meta"><span class="badge-salla">Salla</span><span class="badge-geo">Saudi Arabia</span></div>
           </a>
           <a class="store" href="https://original-flask.com" target="_blank" rel="noopener">
-            <span class="s-name">Original Flask <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+            <span class="s-name">Original Flask <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></span>
             <div class="s-niche">Stainless-steel flasks &amp; bottles</div>
             <div class="s-meta"><span class="badge-salla">Salla</span><span class="badge-geo">Saudi Arabia</span></div>
           </a>
           <a class="store" href="https://sara-beauty-store.com" target="_blank" rel="noopener">
-            <span class="s-name">Sara Beauty <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+            <span class="s-name">Sara Beauty <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></span>
             <div class="s-niche">Beauty &amp; care products</div>
             <div class="s-meta"><span class="badge-salla">Salla</span><span class="badge-geo">Saudi Arabia</span></div>
           </a>
           <a class="store" href="https://atlas-beauty-sa.com" target="_blank" rel="noopener">
-            <span class="s-name">Atlas Beauty <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+            <span class="s-name">Atlas Beauty <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></span>
             <div class="s-niche">Moroccan beauty products</div>
             <div class="s-meta"><span class="badge-salla">Salla</span><span class="badge-geo">Saudi Arabia</span></div>
           </a>
@@ -384,7 +385,7 @@
 
           <article class="card">
             <div class="repo-head">
-              <svg class="gh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 12l5 8M16 4l5 8-5 8"/></svg>
+              <svg class="gh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 12l5 8M16 4l5 8-5 8"></path></svg>
               <span class="mono">Event Management API</span>
             </div>
             <div class="card-body">
@@ -396,7 +397,7 @@
 
           <article class="card">
             <div class="repo-head">
-              <svg class="gh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 12l5 8M16 4l5 8-5 8"/></svg>
+              <svg class="gh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 12l5 8M16 4l5 8-5 8"></path></svg>
               <span class="mono">Modular Blog Platform (HMVC)</span>
             </div>
             <div class="card-body">
@@ -408,7 +409,7 @@
 
           <article class="card">
             <div class="repo-head">
-              <svg class="gh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 12l5 8M16 4l5 8-5 8"/></svg>
+              <svg class="gh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 12l5 8M16 4l5 8-5 8"></path></svg>
               <span class="mono">Authentication System</span>
             </div>
             <div class="card-body">
@@ -420,7 +421,7 @@
 
           <article class="card">
             <div class="repo-head">
-              <svg class="gh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 12l5 8M16 4l5 8-5 8"/></svg>
+              <svg class="gh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 12l5 8M16 4l5 8-5 8"></path></svg>
               <span class="mono">Book Review System</span>
             </div>
             <div class="card-body">
@@ -432,7 +433,7 @@
 
           <article class="card">
             <div class="repo-head">
-              <svg class="gh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 12l5 8M16 4l5 8-5 8"/></svg>
+              <svg class="gh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 3 12l5 8M16 4l5 8-5 8"></path></svg>
               <span class="mono">Task Management System</span>
             </div>
             <div class="card-body">
@@ -510,7 +511,7 @@
             <a class="btn" href="https://www.linkedin.com/in/mohamed-gamal-7b2b03253" target="_blank" rel="noopener">LinkedIn</a>
             <a class="btn" href="https://github.com/mohamedgamal22001" target="_blank" rel="noopener">GitHub</a>
             <a class="btn" href="https://mohamedgamal22001.github.io/CV_Mohamed_Gamal_Backend.pdf" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path><path d="M12 15V3"></path></svg>
               Download my CV
             </a>
             <a class="btn" href="https://github.com/mohamedgamal22001/mohamedgamal22001.github.io" target="_blank" rel="noopener">Portfolio source</a>
@@ -525,5 +526,6 @@
 
 
 
-  </body>
-</html>
+  
+
+</body></html>
